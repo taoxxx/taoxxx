@@ -1,5 +1,6 @@
 ## Hi there 👋
-! ./banner.jpg
+![My Banner](./banner.jpg)
+
 
 
 
