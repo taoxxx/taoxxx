@@ -1,4 +1,3 @@
-## Hi there 👋
 ![My Banner](./banner.jpg)
 
 
